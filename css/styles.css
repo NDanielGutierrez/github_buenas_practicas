@@ -1,0 +1,199 @@
+/* =========================
+   VARIABLES (COLORES)
+========================= */
+:root {
+    --azul-principal: #1e90ff;
+    --azul-oscuro: #0f172a;
+    --azul-claro: #e0f2fe;
+    --azul-suave: #bae6fd;
+    --blanco: #ffffff;
+    --gris: #64748b;
+    --sombra: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(to bottom, #f0f9ff, #e0f2fe);
+    color: var(--azul-oscuro);
+    line-height: 1.7;
+}
+
+/* =========================
+   CONTENEDOR
+========================= */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* =========================
+   HERO
+========================= */
+.hero {
+    background: linear-gradient(135deg, #1e3a8a, #38bdf8);
+    color: var(--blanco);
+    padding: 80px 20px;
+    text-align: center;
+    box-shadow: var(--sombra);
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.nav {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: var(--sombra);
+}
+
+.nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 15px;
+    list-style: none;
+}
+
+.nav a {
+    text-decoration: none;
+    color: var(--azul-principal);
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.nav a:hover {
+    color: #0ea5e9;
+    transform: translateY(-2px);
+}
+
+/* =========================
+   SECCIONES
+========================= */
+main section {
+    background: var(--blanco);
+    padding: 30px;
+    margin: 40px 0;
+    border-radius: 15px;
+    box-shadow: var(--sombra);
+    transition: transform 0.3s ease;
+}
+
+main section:hover {
+    transform: translateY(-5px);
+}
+
+/* TITULOS */
+h2 {
+    margin-bottom: 15px;
+    color: var(--azul-principal);
+    border-left: 5px solid var(--azul-principal);
+    padding-left: 10px;
+}
+
+/* LISTAS */
+ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+/* TEXTO */
+p {
+    color: var(--gris);
+}
+
+/* =========================
+   BLOQUES DE CÓDIGO
+========================= */
+pre {
+    background: #0f172a;
+    color: #38bdf8;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 15px;
+    overflow-x: auto;
+    font-size: 0.9rem;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+    background: #0f172a;
+    color: var(--blanco);
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .nav ul {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    main section {
+        padding: 20px;
+    }
+}
+
+/* =========================
+   DETALLES EXTRA PRO
+========================= */
+
+/* Scroll suave */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Selección de texto */
+::selection {
+    background: var(--azul-principal);
+    color: white;
+}
+
+/* Barra scroll (solo Chrome) */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--azul-principal);
+    border-radius: 10px;
+}

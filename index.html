@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buenas prácticas en GitHub</title>
+
+    <!-- CSS externo -->
+<link rel="stylesheet" href="./css/styles.css">
+    <!-- Fuente opcional (puedes cambiarla) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER / HERO -->
+    <header class="hero">
+        <div class="container">
+            <h1>Buenas prácticas en GitHub</h1>
+            <p>Aprende a organizar tus proyectos como un profesional 🚀</p>
+        </div>
+    </header>
+
+    <!-- NAVEGACIÓN -->
+    <nav class="nav">
+        <div class="container">
+            <ul>
+                <li><a href="#intro">Introducción</a></li>
+                <li><a href="#commits">Commits</a></li>
+                <li><a href="#branches">Branches</a></li>
+                <li><a href="#readme">README</a></li>
+                <li><a href="#tips">Tips</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="container">
+
+        <section id="intro">
+            <h2>📌 Introducción</h2>
+            <p>
+                GitHub es una herramienta esencial para desarrolladores. Usarlo correctamente
+                mejora la colaboración, organización y mantenimiento del código.
+            </p>
+        </section>
+
+        <section id="commits">
+            <h2>💬 Buenas prácticas en commits</h2>
+            <ul>
+                <li>Escribe mensajes claros y descriptivos</li>
+                <li>Usa verbos en presente (Ej: "Agrega login")</li>
+                <li>Haz commits pequeños y frecuentes</li>
+            </ul>
+
+            <pre><code>git commit -m "Agrega validación de formulario"</code></pre>
+        </section>
+
+        <section id="branches">
+            <h2>🌿 Uso de ramas (branches)</h2>
+            <p>
+                Trabaja en ramas para evitar romper el código principal.
+            </p>
+
+            <ul>
+                <li><strong>main:</strong> código estable</li>
+                <li><strong>feature/nueva-funcion:</strong> nuevas características</li>
+                <li><strong>fix/error-login:</strong> correcciones</li>
+            </ul>
+        </section>
+
+        <section id="readme">
+            <h2>📘 README bien estructurado</h2>
+            <p>Un buen README debe incluir:</p>
+
+            <ul>
+                <li>Descripción del proyecto</li>
+                <li>Cómo instalarlo</li>
+                <li>Cómo usarlo</li>
+                <li>Tecnologías utilizadas</li>
+            </ul>
+        </section>
+
+        <section id="tips">
+            <h2>🔥 Tips adicionales</h2>
+           <ol>
+    <li>
+        <strong>Prueba tus cambios antes de hacer commit</strong><br>
+        Siempre es bueno probar tus cambios antes de enviarlos a tu repositorio local. 
+        Las pruebas son una capa adicional de seguridad que te permite identificar errores 
+        antes de que lleguen a producción.
+    </li>
+
+    <li>
+        <strong>Usa diferentes ramas</strong><br>
+        Las ramas permiten tener múltiples versiones de tu código en un solo repositorio. 
+        Facilitan la comparación de cambios, mejoran la calidad del código y fomentan la colaboración.
+    </li>
+
+    <li>
+        <strong>Realiza commit frecuentemente</strong><br>
+        Hacer commits frecuentes reduce conflictos y permite identificar fácilmente cuándo 
+        algo dejó de funcionar. Puedes hacer commits localmente todo el tiempo y hacer push 
+        cuando todo esté listo.
+    </li>
+
+    <li>
+        <strong>No integres dependencias</strong><br>
+        Tu repositorio debe contener solo código fuente. Incluir dependencias aumenta 
+        innecesariamente el tamaño del proyecto.
+    </li>
+
+    <li>
+        <strong>Crea un archivo .gitignore significativo</strong><br>
+        Es esencial para ignorar archivos innecesarios y evitar errores o conflictos 
+        en el repositorio.
+    </li>
+
+    <li>
+        <strong>Escribe mensajes de commit útiles</strong><br>
+        Los mensajes deben ser claros, sencillos y significativos. Esto ayuda tanto a otros 
+        desarrolladores como a ti mismo a entender los cambios realizados.
+    </li>
+</ol>
+
+<h3>Principales ramas y sus funciones</h3>
+
+<ul>
+    <li><strong>main:</strong> Código estable listo para producción.</li>
+    <li><strong>dev:</strong> Integración de nuevas funcionalidades.</li>
+    <li><strong>qa:</strong> Pruebas de control de calidad.</li>
+    <li><strong>uat:</strong> Validación final antes de producción.</li>
+</ul>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 - Práctica GitHub</p>
+        </div>
+    </footer>
+
+</body>
+</html>
